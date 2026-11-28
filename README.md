@@ -4,7 +4,7 @@
 
 *Passionate about low-level programming and understanding how computers really work.*
 
-I focus on **ARM architecture**, developing custom operating system and low level solutions from scratch. Currently preparing to teach ARM assembly at university. Always exploring the boundaries of bare-metal programming.
+I focus on **ARM architecture**, developing custom operating system and low level solutions from scratch. Currently ARM assembly teaching assistant at the university. Always exploring the boundaries of bare-metal programming.
 
 ---
 
@@ -13,8 +13,15 @@ I focus on **ARM architecture**, developing custom operating system and low leve
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **[GeT OS](https://github.com/atwardzik/os_kernel)** | Custom ARM operating system for my [GeT Computer](https://github.com/atwardzik/GeT_Computer) | C, ARM Assembly, CMake, Makefile |
+| **[MultiASM - Exercises and Laboratory Book](https://home.roboticlab.eu/en/multiasm/remotelab)** | I authored ARM assembly scenarios for SUT's ARM laboratory | ARM Assembly, C |
 | **[hxutil](https://github.com/atwardzik/hxutil)** | Simple IDE for low-level development with syntax highlighting | C++, Qt |
 | **[CPUemulator](https://gitlab.com/atwardzik/cpuemulator)** | CPU emulator with custom architecture, featuring integrated assembler, disassembler, and debugger | C++
+
+## Hardware Projects
+| Project | Description |
+| :--- | :--- |
+| **[GeT Computer](https://github.com/atwardzik/GeT_Computer)** | Single-board computer based on RP2350 MCU  |
+| **[PCB Reflow Station](https://github.com/atwardzik/reflow_station_pcb)** | Customisable reflow station for soldering PCBs based on STM32F469VIT6 MCU |
 
 ---
 
@@ -23,7 +30,7 @@ I focus on **ARM architecture**, developing custom operating system and low leve
 
 **OS:** `Linux` `macOS`
 
-**Tools:** `nvim` `CLion` `VSCode` `Git`
+**Tools:** `nvim` `CLion` `VSCode` `git` `Pads Pro` `KiCad`
 
 ---
 
