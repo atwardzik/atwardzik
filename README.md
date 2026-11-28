@@ -13,7 +13,7 @@ I focus on **ARM architecture**, developing custom operating system and low leve
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **[GeT OS](https://github.com/atwardzik/os_kernel)** | Custom ARM operating system for my [GeT Computer](https://github.com/atwardzik/GeT_Computer) | C, ARM Assembly, CMake, Makefile |
-| **[MultiASM - Exercises and Laboratory Book](https://home.roboticlab.eu/en/multiasm/remotelab)** | I authored ARM assembly scenarios for SUT's ARM laboratory | ARM Assembly, C |
+| **[MultiASM - Exercises and Laboratory Book](https://home.roboticlab.eu/en/multiasm/remotelab)** | I authored assembly scenarios for SUT's ARM laboratory | ARM Assembly, C |
 | **[hxutil](https://github.com/atwardzik/hxutil)** | Simple IDE for low-level development with syntax highlighting | C++, Qt |
 | **[CPUemulator](https://gitlab.com/atwardzik/cpuemulator)** | CPU emulator with custom architecture, featuring integrated assembler, disassembler, and debugger | C++
 
